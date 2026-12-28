@@ -44,7 +44,7 @@ No extra software or libraries need to be installed.
 If you want ready-to-use B-roll, light-leak overlays, PNGs, transitions, paper textures, and extra sound effects:
 
 1. Download the **Extra Asset Pack** from Google Drive:  
-   **[Download Extra Asset Pack (Google Drive)](YOUR_GOOGLE_DRIVE_LINK_HERE)**
+   **[Download Extra Asset Pack (Google Drive)](https://drive.google.com/file/d/1uYQnGFHql7nT5i3MnbpR7IgQzbje6Q1c/view?usp=sharing)**
 2. Extract the downloaded folder anywhere on your PC (for example, `D:\Extra`).
 3. Inside InfinityEditor, go to **Media -> Pack -> Choose Folder** and select the extracted folder.
 4. Your pack will automatically stay linked across all your projects without copying or duplicating files.
