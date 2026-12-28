@@ -2,8 +2,7 @@
 
 **InfinityEditor v.1** is a free desktop video editor for Windows designed for fast manual editing and optional AI-assisted editing. It runs completely offline with no subscriptions, no accounts, and no watermarks.
 
-![InfinityEditor Hero](<img width="1920" height="1080" alt="01_Hero_Banner" src="https://github.com/user-attachments/assets/c46e7357-d07c-403b-be5d-1539da5688d2" />
-)
+![InfinityEditor Hero]()
 
 ## Interface Preview
 
